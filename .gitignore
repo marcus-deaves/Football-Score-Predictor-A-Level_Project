@@ -1,0 +1,8 @@
+Private_info.py
+User_Information.csv
+user_points.csv
+user_predictions/
+.idea/
+venv/
+__pycache__/
+*.pyc

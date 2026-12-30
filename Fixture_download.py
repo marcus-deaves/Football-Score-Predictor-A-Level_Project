@@ -3,6 +3,9 @@ from datetime import datetime
 import requests
 from Private_info import apikey
 
+
+
+
 ## import all the modules that i need
 
 url = "https://api-football-v1.p.rapidapi.com/v3/fixtures"  # My API URL
@@ -39,11 +42,9 @@ for x in range(len(list_of_fixtures)):
         winner = "not played"
         score_home = "no score"
         score_away = "no score"
-    match_info.append([game_week, date, time, home_team, away_team, venue, score_home, score_away, winner, timestamp])
+    match_info.append([game_week, date, time, home_team, score_home, score_away,away_team, venue, winner, timestamp])
 
 match_info = sorted(match_info, key=lambda l: l[9], reverse=False)
-for i in range(len(match_info)):
-    match_info[i].pop()
 
 with open("master_table.csv", "w", newline="") as f:
     writer = csv.writer(f)
@@ -56,17 +57,20 @@ def write_to_file(filename, output):
         writer.writerows(output)
 
 
-fixture_list = [["game_week", "date", "time", "home_team", "away_team", "venue", "score_home", "score_away", "winner"]]
-result_list = [["game_week", "date", "time", "home_team", "away_team", "venue", "score_home", "score_away", "winner"]]
+fixture_list = [["game_week", "date", "time", "home_team", "away_team", "venue", "score_home", "score_away", "winner", "timestamp"]]
+result_list = [["game_week", "date", "time", "home_team", "away_team", "venue", "score_home", "score_away", "winner", "timestamp"]]
 
 match_info.pop(0)
 
 for x in match_info:
     if x[8] == "not played":
-        result_list.append(x)
-    else:
         fixture_list.append(x)
-
+    else:
+        result_list.append(x)
 
 write_to_file("fixture_list.csv", fixture_list)
 write_to_file("result_list.csv", result_list)
+
+
+
+

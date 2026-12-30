@@ -8,15 +8,15 @@ team_list = ["Arsenal", "Aston Villa", "Bournemouth", "Brentford", "Brighton", "
              "Fulham", "Leeds", "Leicester", "Liverpool", "Manchester City", "Manchester United", "Newcastle",
              "Nottingham Forest", "Southampton", "Tottenham", "West Ham", "Wolves"]
 
+sg.theme_global("BlueMono")
 
 def password_checker(password1, password2):  # checks password validity and returns True or False
     if password1 != password2:
-        sg.popup(custom_text="Passwords do not match", any_key_closes=True)
+        sg.popup(custom_text="Passwords do not match", any_key_closes=False)
 
     else:  # using https://www.geeksforgeeks.org/python-program-check-validity-password/ I constructed a way of
         # checking passwords for containing special characters, uppercase letters, lowercase letters and numbers.
         password = password1
-        flag = 0
         while True:
             if len(password) < 8:
                 flag = -1
@@ -37,7 +37,6 @@ def password_checker(password1, password2):  # checks password validity and retu
                 flag = -1
                 break
             else:
-                flag = 0
                 return True
 
         if flag == -1:
@@ -81,7 +80,14 @@ def registration_page():  # Allows the user to register and outputs user info an
         if event == "Register":
             user_info = []
             for x in range(1, 7):
-                user_info.append(values[x])
+
+                if values[x] == "":
+                    sg.popup(custom_text="please populate all fields")
+                    window.close()
+                    registration_page()
+
+                else:
+                    user_info.append(values[x])
             if password_checker(values[6], values[7]):
                 window.close()
                 handle_user_info(user_info)
@@ -94,25 +100,32 @@ def registration_page():  # Allows the user to register and outputs user info an
     window.close()
 
 
-def Login_page():
+def Login_page():#  My function for loging someone in.
 
-    sg.theme("BlueMono")
+    # chosing the color scheme of my GUI
 
     layout = [
-        [sg.Text("LOGIN OR REGISTER", font=("Bold", 25), auto_size_text=True)],
-        [sg.Text("Username:"), sg.In(s=30, key="username", do_not_clear=False)],
-        [sg.Text("Password:"), sg.In(password_char="*", s=30, pad=8, key="password", do_not_clear=False)],
-        [sg.Button(button_text="Login", size=10),
-         sg.Button(button_text="Register", size=10)]
+        [sg.Text("LOGIN OR REGISTER", font=("Bold", 25), auto_size_text=True)], # Creates text, sets it to bold and auto sizes the text
+        [sg.Text("Username:"), sg.In(s=30, key="username", do_not_clear=False)], # Creates text, sets size and key and clears on reload
+        [sg.Text("Password:"), sg.In(password_char="*", s=30, pad=8, key="password", do_not_clear=False)], # Creates text, sets it to show * instead of characters and dont clear
+        [sg.Button(button_text="Login", size=10), # Creates a button and sets the size
+        sg.Button(button_text="Register", size=10)],
+        [sg.Button(button_text="Blue theme", size=10)]
     ]
 
     window = sg.Window(title="Football Score Predictor", layout=layout, margins=(50, 75), element_justification="c", finalize=True)
-    window["password"].bind("<Return>", "_Enter")
+    # creates the GUi window and sets the layout and makes the margins, makes everything centered.
+    window["password"].bind("<Return>", "_Enter") # Makes it so if the enter or return key is pressed in the password button it triggers the event. 
     while True:
         event, values = window.read()
 
         if event == sg.WIN_CLOSED:
             quit()
+        if event == "Blue theme":
+            sg.theme_global("LightBrown4")
+            window.close()
+            Login_page()
+
         elif event == "password" + "_Enter":
             user_info_dict = []
 
@@ -135,7 +148,7 @@ def Login_page():
                     return username
             if not success:
                 sg.popup(custom_text="Username or Password invalid. Please try again or register an account.",
-                         auto_close=True, auto_close_duration=20)
+                         auto_close=True, auto_close_duration=10)
                 continue
 
         elif event == "Login":

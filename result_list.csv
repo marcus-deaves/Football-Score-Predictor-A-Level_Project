@@ -1,118 +1,338 @@
-game_week,date,time,home_team,away_team,venue,score_home,score_away,winner
-25,2023-02-25,12:30:00,Newcastle,Brighton,St. James' Park,no score,no score,not played
-28,2023-03-17,20:00:00,Nottingham Forest,Newcastle,The City Ground,no score,no score,not played
-28,2023-03-18,15:00:00,Aston Villa,Bournemouth,Villa Park,no score,no score,not played
-28,2023-03-18,15:00:00,Brentford,Leicester,Gtech Community Stadium,no score,no score,not played
-28,2023-03-18,15:00:00,Liverpool,Fulham,Anfield,no score,no score,not played
-28,2023-03-18,15:00:00,Southampton,Tottenham,St. Mary's Stadium,no score,no score,not played
-28,2023-03-18,15:00:00,Wolves,Leeds,Molineux Stadium,no score,no score,not played
-28,2023-03-18,17:30:00,Chelsea,Everton,Stamford Bridge,no score,no score,not played
-28,2023-03-19,14:00:00,Arsenal,Crystal Palace,Emirates Stadium,no score,no score,not played
-28,2023-03-19,14:00:00,Brighton,Manchester United,The American Express Community Stadium,no score,no score,not played
-28,2023-03-19,16:30:00,Manchester City,West Ham,Etihad Stadium,no score,no score,not played
-29,2023-04-01,12:30:00,Manchester City,Liverpool,Etihad Stadium,no score,no score,not played
-29,2023-04-01,15:00:00,Bournemouth,Fulham,Vitality Stadium,no score,no score,not played
-29,2023-04-01,15:00:00,Arsenal,Leeds,Emirates Stadium,no score,no score,not played
-29,2023-04-01,15:00:00,Brighton,Brentford,The American Express Community Stadium,no score,no score,not played
-29,2023-04-01,15:00:00,Crystal Palace,Leicester,Selhurst Park,no score,no score,not played
-29,2023-04-01,15:00:00,Nottingham Forest,Wolves,The City Ground,no score,no score,not played
-29,2023-04-01,17:30:00,Chelsea,Aston Villa,Stamford Bridge,no score,no score,not played
-29,2023-04-02,14:00:00,West Ham,Southampton,London Stadium,no score,no score,not played
-29,2023-04-02,16:30:00,Newcastle,Manchester United,St. James' Park,no score,no score,not played
-29,2023-04-03,20:00:00,Everton,Tottenham,Goodison Park,no score,no score,not played
-7,2023-04-04,19:45:00,Bournemouth,Brighton,Vitality Stadium,no score,no score,not played
-7,2023-04-04,19:45:00,Leeds,Nottingham Forest,Elland Road,no score,no score,not played
-7,2023-04-04,19:45:00,Leicester,Aston Villa,King Power Stadium,no score,no score,not played
-8,2023-04-04,20:00:00,Chelsea,Liverpool,Stamford Bridge,no score,no score,not played
-7,2023-04-05,20:00:00,West Ham,Newcastle,London Stadium,no score,no score,not played
-25,2023-04-05,20:00:00,Manchester United,Brentford,Old Trafford,no score,no score,not played
-30,2023-04-08,12:30:00,Manchester United,Everton,Old Trafford,no score,no score,not played
-30,2023-04-08,15:00:00,Aston Villa,Nottingham Forest,Villa Park,no score,no score,not played
-30,2023-04-08,15:00:00,Brentford,Newcastle,Gtech Community Stadium,no score,no score,not played
-30,2023-04-08,15:00:00,Fulham,West Ham,Craven Cottage,no score,no score,not played
-30,2023-04-08,15:00:00,Leicester,Bournemouth,King Power Stadium,no score,no score,not played
-30,2023-04-08,15:00:00,Tottenham,Brighton,Tottenham Hotspur Stadium,no score,no score,not played
-30,2023-04-08,15:00:00,Wolves,Chelsea,Molineux Stadium,no score,no score,not played
-30,2023-04-08,17:30:00,Leeds,Crystal Palace,Elland Road,no score,no score,not played
-30,2023-04-09,14:00:00,Southampton,Manchester City,St. Mary's Stadium,no score,no score,not played
-30,2023-04-09,16:30:00,Liverpool,Arsenal,Anfield,no score,no score,not played
-31,2023-04-15,12:30:00,Aston Villa,Newcastle,Villa Park,no score,no score,not played
-31,2023-04-15,15:00:00,Chelsea,Brighton,Stamford Bridge,no score,no score,not played
-31,2023-04-15,15:00:00,Everton,Fulham,Goodison Park,no score,no score,not played
-31,2023-04-15,15:00:00,Southampton,Crystal Palace,St. Mary's Stadium,no score,no score,not played
-31,2023-04-15,15:00:00,Tottenham,Bournemouth,Tottenham Hotspur Stadium,no score,no score,not played
-31,2023-04-15,15:00:00,Wolves,Brentford,Molineux Stadium,no score,no score,not played
-31,2023-04-15,17:30:00,Nottingham Forest,Manchester United,The City Ground,no score,no score,not played
-31,2023-04-16,14:00:00,West Ham,Arsenal,London Stadium,no score,no score,not played
-31,2023-04-16,16:30:00,Manchester City,Leicester,Etihad Stadium,no score,no score,not played
-31,2023-04-17,20:00:00,Leeds,Liverpool,Elland Road,no score,no score,not played
-32,2023-04-21,20:00:00,Arsenal,Southampton,Emirates Stadium,no score,no score,not played
-32,2023-04-22,12:30:00,Fulham,Leeds,Craven Cottage,no score,no score,not played
-32,2023-04-22,15:00:00,Bournemouth,West Ham,Vitality Stadium,no score,no score,not played
-32,2023-04-22,15:00:00,Brentford,Aston Villa,Gtech Community Stadium,no score,no score,not played
-32,2023-04-22,15:00:00,Crystal Palace,Everton,Selhurst Park,no score,no score,not played
-32,2023-04-22,15:00:00,Leicester,Wolves,King Power Stadium,no score,no score,not played
-32,2023-04-22,15:00:00,Liverpool,Nottingham Forest,Anfield,no score,no score,not played
-32,2023-04-22,17:30:00,Manchester United,Chelsea,Old Trafford,no score,no score,not played
-32,2023-04-23,14:00:00,Newcastle,Tottenham,St. James' Park,no score,no score,not played
-32,2023-04-23,16:30:00,Brighton,Manchester City,The American Express Community Stadium,no score,no score,not played
-33,2023-04-25,19:30:00,Wolves,Crystal Palace,Molineux Stadium,no score,no score,not played
-33,2023-04-25,19:45:00,Aston Villa,Fulham,Villa Park,no score,no score,not played
-33,2023-04-25,19:45:00,Southampton,Bournemouth,St. Mary's Stadium,no score,no score,not played
-33,2023-04-25,20:00:00,Leeds,Leicester,Elland Road,no score,no score,not played
-33,2023-04-26,19:30:00,Nottingham Forest,Brighton,The City Ground,no score,no score,not played
-33,2023-04-26,19:45:00,West Ham,Liverpool,London Stadium,no score,no score,not played
-33,2023-04-26,19:45:00,Chelsea,Brentford,Stamford Bridge,no score,no score,not played
-33,2023-04-26,20:00:00,Manchester City,Arsenal,Etihad Stadium,no score,no score,not played
-33,2023-04-27,19:45:00,Everton,Newcastle,Goodison Park,no score,no score,not played
-33,2023-04-27,20:15:00,Tottenham,Manchester United,Tottenham Hotspur Stadium,no score,no score,not played
-34,2023-04-29,12:30:00,Crystal Palace,West Ham,Selhurst Park,no score,no score,not played
-34,2023-04-29,15:00:00,Bournemouth,Leeds,Vitality Stadium,no score,no score,not played
-34,2023-04-29,15:00:00,Brentford,Nottingham Forest,Gtech Community Stadium,no score,no score,not played
-34,2023-04-29,15:00:00,Brighton,Wolves,The American Express Community Stadium,no score,no score,not played
-34,2023-04-29,17:30:00,Arsenal,Chelsea,Emirates Stadium,no score,no score,not played
-34,2023-04-30,14:00:00,Fulham,Manchester City,Craven Cottage,no score,no score,not played
-34,2023-04-30,14:00:00,Manchester United,Aston Villa,Old Trafford,no score,no score,not played
-34,2023-04-30,14:00:00,Newcastle,Southampton,St. James' Park,no score,no score,not played
-34,2023-04-30,16:30:00,Liverpool,Tottenham,Anfield,no score,no score,not played
-34,2023-05-01,20:00:00,Leicester,Everton,King Power Stadium,no score,no score,not played
-35,2023-05-06,15:00:00,Bournemouth,Chelsea,Vitality Stadium,no score,no score,not played
-35,2023-05-06,15:00:00,Brighton,Everton,The American Express Community Stadium,no score,no score,not played
-35,2023-05-06,15:00:00,Fulham,Leicester,Craven Cottage,no score,no score,not played
-35,2023-05-06,15:00:00,Liverpool,Brentford,Anfield,no score,no score,not played
-35,2023-05-06,15:00:00,Manchester City,Leeds,Etihad Stadium,no score,no score,not played
-35,2023-05-06,15:00:00,Newcastle,Arsenal,St. James' Park,no score,no score,not played
-35,2023-05-06,15:00:00,Nottingham Forest,Southampton,The City Ground,no score,no score,not played
-35,2023-05-06,15:00:00,Tottenham,Crystal Palace,Tottenham Hotspur Stadium,no score,no score,not played
-35,2023-05-06,15:00:00,West Ham,Manchester United,London Stadium,no score,no score,not played
-35,2023-05-06,15:00:00,Wolves,Aston Villa,Molineux Stadium,no score,no score,not played
-36,2023-05-13,15:00:00,Arsenal,Brighton,Emirates Stadium,no score,no score,not played
-36,2023-05-13,15:00:00,Aston Villa,Tottenham,Villa Park,no score,no score,not played
-36,2023-05-13,15:00:00,Brentford,West Ham,Gtech Community Stadium,no score,no score,not played
-36,2023-05-13,15:00:00,Chelsea,Nottingham Forest,Stamford Bridge,no score,no score,not played
-36,2023-05-13,15:00:00,Crystal Palace,Bournemouth,Selhurst Park,no score,no score,not played
-36,2023-05-13,15:00:00,Everton,Manchester City,Goodison Park,no score,no score,not played
-36,2023-05-13,15:00:00,Leeds,Newcastle,Elland Road,no score,no score,not played
-36,2023-05-13,15:00:00,Leicester,Liverpool,King Power Stadium,no score,no score,not played
-36,2023-05-13,15:00:00,Manchester United,Wolves,Old Trafford,no score,no score,not played
-36,2023-05-13,15:00:00,Southampton,Fulham,St. Mary's Stadium,no score,no score,not played
-37,2023-05-20,15:00:00,Bournemouth,Manchester United,Vitality Stadium,no score,no score,not played
-37,2023-05-20,15:00:00,Brighton,Southampton,The American Express Community Stadium,no score,no score,not played
-37,2023-05-20,15:00:00,Fulham,Crystal Palace,Craven Cottage,no score,no score,not played
-37,2023-05-20,15:00:00,Liverpool,Aston Villa,Anfield,no score,no score,not played
-37,2023-05-20,15:00:00,Manchester City,Chelsea,Etihad Stadium,no score,no score,not played
-37,2023-05-20,15:00:00,Newcastle,Leicester,St. James' Park,no score,no score,not played
-37,2023-05-20,15:00:00,Nottingham Forest,Arsenal,The City Ground,no score,no score,not played
-37,2023-05-20,15:00:00,Tottenham,Brentford,Tottenham Hotspur Stadium,no score,no score,not played
-37,2023-05-20,15:00:00,West Ham,Leeds,London Stadium,no score,no score,not played
-37,2023-05-20,15:00:00,Wolves,Everton,Molineux Stadium,no score,no score,not played
-38,2023-05-28,16:30:00,Arsenal,Wolves,Emirates Stadium,no score,no score,not played
-38,2023-05-28,16:30:00,Aston Villa,Brighton,Villa Park,no score,no score,not played
-38,2023-05-28,16:30:00,Brentford,Manchester City,Gtech Community Stadium,no score,no score,not played
-38,2023-05-28,16:30:00,Chelsea,Newcastle,Stamford Bridge,no score,no score,not played
-38,2023-05-28,16:30:00,Crystal Palace,Nottingham Forest,Selhurst Park,no score,no score,not played
-38,2023-05-28,16:30:00,Everton,Bournemouth,Goodison Park,no score,no score,not played
-38,2023-05-28,16:30:00,Leeds,Tottenham,Elland Road,no score,no score,not played
-38,2023-05-28,16:30:00,Leicester,West Ham,King Power Stadium,no score,no score,not played
-38,2023-05-28,16:30:00,Manchester United,Fulham,Old Trafford,no score,no score,not played
-38,2023-05-28,16:30:00,Southampton,Liverpool,St. Mary's Stadium,no score,no score,not played
+game_week,date,time,home_team,away_team,venue,score_home,score_away,winner,timestamp
+1,2022-08-05,20:00:00,Crystal Palace,0,2,Arsenal,Selhurst Park,Arsenal,1659726000
+1,2022-08-06,12:30:00,Fulham,2,2,Liverpool,Craven Cottage,Draw,1659785400
+1,2022-08-06,15:00:00,Bournemouth,2,0,Aston Villa,Vitality Stadium,Bournemouth,1659794400
+1,2022-08-06,15:00:00,Leeds,2,1,Wolves,Elland Road,Leeds,1659794400
+1,2022-08-06,15:00:00,Newcastle,2,0,Nottingham Forest,St. James' Park,Newcastle,1659794400
+1,2022-08-06,15:00:00,Tottenham,4,1,Southampton,Tottenham Hotspur Stadium,Tottenham,1659794400
+1,2022-08-06,17:30:00,Everton,0,1,Chelsea,Goodison Park,Chelsea,1659803400
+1,2022-08-07,14:00:00,Leicester,2,2,Brentford,King Power Stadium,Draw,1659877200
+1,2022-08-07,14:00:00,Manchester United,1,2,Brighton,Old Trafford,Brighton,1659877200
+1,2022-08-07,16:30:00,West Ham,0,2,Manchester City,London Stadium,Manchester City,1659886200
+2,2022-08-13,12:30:00,Aston Villa,2,1,Everton,Villa Park,Aston Villa,1660390200
+2,2022-08-13,15:00:00,Arsenal,4,2,Leicester,Emirates Stadium,Arsenal,1660399200
+2,2022-08-13,15:00:00,Brighton,0,0,Newcastle,The American Express Community Stadium,Draw,1660399200
+2,2022-08-13,15:00:00,Manchester City,4,0,Bournemouth,Etihad Stadium,Manchester City,1660399200
+2,2022-08-13,15:00:00,Southampton,2,2,Leeds,St. Mary's Stadium,Draw,1660399200
+2,2022-08-13,15:00:00,Wolves,0,0,Fulham,Molineux Stadium,Draw,1660399200
+2,2022-08-13,17:30:00,Brentford,4,0,Manchester United,Gtech Community Stadium,Brentford,1660408200
+2,2022-08-14,14:00:00,Nottingham Forest,1,0,West Ham,The City Ground,Nottingham Forest,1660482000
+2,2022-08-14,16:30:00,Chelsea,2,2,Tottenham,Stamford Bridge,Draw,1660491000
+2,2022-08-15,20:00:00,Liverpool,1,1,Crystal Palace,Anfield,Draw,1660590000
+3,2022-08-20,12:30:00,Tottenham,1,0,Wolves,Tottenham Hotspur Stadium,Tottenham,1660995000
+3,2022-08-20,15:00:00,Crystal Palace,3,1,Aston Villa,Selhurst Park,Crystal Palace,1661004000
+3,2022-08-20,15:00:00,Everton,1,1,Nottingham Forest,Goodison Park,Draw,1661004000
+3,2022-08-20,15:00:00,Fulham,3,2,Brentford,Craven Cottage,Fulham,1661004000
+3,2022-08-20,15:00:00,Leicester,1,2,Southampton,King Power Stadium,Southampton,1661004000
+3,2022-08-20,17:30:00,Bournemouth,0,3,Arsenal,Vitality Stadium,Arsenal,1661013000
+3,2022-08-21,14:00:00,Leeds,3,0,Chelsea,Elland Road,Leeds,1661086800
+3,2022-08-21,14:00:00,West Ham,0,2,Brighton,London Stadium,Brighton,1661086800
+3,2022-08-21,16:30:00,Newcastle,3,3,Manchester City,St. James' Park,Draw,1661095800
+3,2022-08-22,20:00:00,Manchester United,2,1,Liverpool,Old Trafford,Manchester United,1661194800
+4,2022-08-27,12:30:00,Southampton,0,1,Manchester United,St. Mary's Stadium,Manchester United,1661599800
+4,2022-08-27,15:00:00,Brentford,1,1,Everton,Gtech Community Stadium,Draw,1661608800
+4,2022-08-27,15:00:00,Brighton,1,0,Leeds,The American Express Community Stadium,Brighton,1661608800
+4,2022-08-27,15:00:00,Chelsea,2,1,Leicester,Stamford Bridge,Chelsea,1661608800
+4,2022-08-27,15:00:00,Liverpool,9,0,Bournemouth,Anfield,Liverpool,1661608800
+4,2022-08-27,15:00:00,Manchester City,4,2,Crystal Palace,Etihad Stadium,Manchester City,1661608800
+4,2022-08-27,17:30:00,Arsenal,2,1,Fulham,Emirates Stadium,Arsenal,1661617800
+4,2022-08-28,14:00:00,Aston Villa,0,1,West Ham,Villa Park,West Ham,1661691600
+4,2022-08-28,14:00:00,Wolves,1,1,Newcastle,Molineux Stadium,Draw,1661691600
+4,2022-08-28,16:30:00,Nottingham Forest,0,2,Tottenham,The City Ground,Tottenham,1661700600
+5,2022-08-30,19:30:00,Fulham,2,1,Brighton,Craven Cottage,Fulham,1661884200
+5,2022-08-30,19:30:00,Crystal Palace,1,1,Brentford,Selhurst Park,Draw,1661884200
+5,2022-08-30,19:45:00,Southampton,2,1,Chelsea,St. Mary's Stadium,Southampton,1661885100
+5,2022-08-30,20:00:00,Leeds,1,1,Everton,Elland Road,Draw,1661886000
+5,2022-08-31,19:30:00,Bournemouth,0,0,Wolves,Vitality Stadium,Draw,1661970600
+5,2022-08-31,19:30:00,Arsenal,2,1,Aston Villa,Emirates Stadium,Arsenal,1661970600
+5,2022-08-31,19:30:00,Manchester City,6,0,Nottingham Forest,Etihad Stadium,Manchester City,1661970600
+5,2022-08-31,19:45:00,West Ham,1,1,Tottenham,London Stadium,Draw,1661971500
+5,2022-08-31,20:00:00,Liverpool,2,1,Newcastle,Anfield,Liverpool,1661972400
+5,2022-09-01,20:00:00,Leicester,0,1,Manchester United,King Power Stadium,Manchester United,1662058800
+6,2022-09-03,12:30:00,Everton,0,0,Liverpool,Goodison Park,Draw,1662204600
+6,2022-09-03,15:00:00,Brentford,5,2,Leeds,Gtech Community Stadium,Brentford,1662213600
+6,2022-09-03,15:00:00,Chelsea,2,1,West Ham,Stamford Bridge,Chelsea,1662213600
+6,2022-09-03,15:00:00,Newcastle,0,0,Crystal Palace,St. James' Park,Draw,1662213600
+6,2022-09-03,15:00:00,Nottingham Forest,2,3,Bournemouth,The City Ground,Bournemouth,1662213600
+6,2022-09-03,15:00:00,Tottenham,2,1,Fulham,Tottenham Hotspur Stadium,Tottenham,1662213600
+6,2022-09-03,15:00:00,Wolves,1,0,Southampton,Molineux Stadium,Wolves,1662213600
+6,2022-09-03,17:30:00,Aston Villa,1,1,Manchester City,Villa Park,Draw,1662222600
+6,2022-09-04,14:00:00,Brighton,5,2,Leicester,The American Express Community Stadium,Brighton,1662296400
+6,2022-09-04,16:30:00,Manchester United,3,1,Arsenal,Old Trafford,Manchester United,1662305400
+8,2022-09-16,20:00:00,Aston Villa,1,0,Southampton,Villa Park,Aston Villa,1663354800
+8,2022-09-16,20:00:00,Nottingham Forest,2,3,Fulham,The City Ground,Fulham,1663354800
+8,2022-09-17,12:30:00,Wolves,0,3,Manchester City,Molineux Stadium,Manchester City,1663414200
+8,2022-09-17,15:00:00,Newcastle,1,1,Bournemouth,St. James' Park,Draw,1663423200
+8,2022-09-17,17:30:00,Tottenham,6,2,Leicester,Tottenham Hotspur Stadium,Tottenham,1663432200
+8,2022-09-18,12:00:00,Brentford,0,3,Arsenal,Gtech Community Stadium,Arsenal,1663498800
+8,2022-09-18,14:15:00,Everton,1,0,West Ham,Goodison Park,Everton,1663506900
+9,2022-10-01,12:30:00,Arsenal,3,1,Tottenham,Emirates Stadium,Arsenal,1664623800
+9,2022-10-01,15:00:00,Bournemouth,0,0,Brentford,Vitality Stadium,Draw,1664632800
+9,2022-10-01,15:00:00,Crystal Palace,1,2,Chelsea,Selhurst Park,Chelsea,1664632800
+9,2022-10-01,15:00:00,Fulham,1,4,Newcastle,Craven Cottage,Newcastle,1664632800
+9,2022-10-01,15:00:00,Liverpool,3,3,Brighton,Anfield,Draw,1664632800
+9,2022-10-01,15:00:00,Southampton,1,2,Everton,St. Mary's Stadium,Everton,1664632800
+9,2022-10-01,17:30:00,West Ham,2,0,Wolves,London Stadium,West Ham,1664641800
+9,2022-10-02,14:00:00,Manchester City,6,3,Manchester United,Etihad Stadium,Manchester City,1664715600
+9,2022-10-02,16:30:00,Leeds,0,0,Aston Villa,Elland Road,Draw,1664724600
+9,2022-10-03,20:00:00,Leicester,4,0,Nottingham Forest,King Power Stadium,Leicester,1664823600
+10,2022-10-08,15:00:00,Bournemouth,2,1,Leicester,Vitality Stadium,Bournemouth,1665237600
+10,2022-10-08,15:00:00,Chelsea,3,0,Wolves,Stamford Bridge,Chelsea,1665237600
+10,2022-10-08,15:00:00,Manchester City,4,0,Southampton,Etihad Stadium,Manchester City,1665237600
+10,2022-10-08,15:00:00,Newcastle,5,1,Brentford,St. James' Park,Newcastle,1665237600
+10,2022-10-08,17:30:00,Brighton,0,1,Tottenham,The American Express Community Stadium,Tottenham,1665246600
+10,2022-10-09,14:00:00,Crystal Palace,2,1,Leeds,Selhurst Park,Crystal Palace,1665320400
+10,2022-10-09,14:00:00,West Ham,3,1,Fulham,London Stadium,West Ham,1665320400
+10,2022-10-09,16:30:00,Arsenal,3,2,Liverpool,Emirates Stadium,Arsenal,1665329400
+10,2022-10-09,19:00:00,Everton,1,2,Manchester United,Goodison Park,Manchester United,1665338400
+10,2022-10-10,20:00:00,Nottingham Forest,1,1,Aston Villa,The City Ground,Draw,1665428400
+11,2022-10-14,20:00:00,Brentford,2,0,Brighton,Gtech Community Stadium,Brentford,1665774000
+11,2022-10-15,12:30:00,Leicester,0,0,Crystal Palace,King Power Stadium,Draw,1665833400
+11,2022-10-15,15:00:00,Fulham,2,2,Bournemouth,Craven Cottage,Draw,1665842400
+11,2022-10-15,15:00:00,Wolves,1,0,Nottingham Forest,Molineux Stadium,Wolves,1665842400
+11,2022-10-15,17:30:00,Tottenham,2,0,Everton,Tottenham Hotspur Stadium,Tottenham,1665851400
+11,2022-10-16,14:00:00,Aston Villa,0,2,Chelsea,Villa Park,Chelsea,1665925200
+11,2022-10-16,14:00:00,Leeds,0,1,Arsenal,Elland Road,Arsenal,1665925200
+11,2022-10-16,14:00:00,Manchester United,0,0,Newcastle,Old Trafford,Draw,1665925200
+11,2022-10-16,14:00:00,Southampton,1,1,West Ham,St. Mary's Stadium,Draw,1665925200
+11,2022-10-16,16:30:00,Liverpool,1,0,Manchester City,Anfield,Liverpool,1665934200
+12,2022-10-18,19:30:00,Brighton,0,0,Nottingham Forest,The American Express Community Stadium,Draw,1666117800
+12,2022-10-18,20:15:00,Crystal Palace,2,1,Wolves,Selhurst Park,Crystal Palace,1666120500
+12,2022-10-19,19:30:00,Bournemouth,0,1,Southampton,Vitality Stadium,Southampton,1666204200
+12,2022-10-19,19:30:00,Brentford,0,0,Chelsea,Gtech Community Stadium,Draw,1666204200
+12,2022-10-19,19:30:00,Newcastle,1,0,Everton,St. James' Park,Newcastle,1666204200
+12,2022-10-19,19:30:00,Liverpool,1,0,West Ham,Anfield,Liverpool,1666204200
+12,2022-10-19,20:15:00,Manchester United,2,0,Tottenham,Old Trafford,Manchester United,1666206900
+12,2022-10-20,19:30:00,Fulham,3,0,Aston Villa,Craven Cottage,Fulham,1666290600
+12,2022-10-20,20:15:00,Leicester,2,0,Leeds,King Power Stadium,Leicester,1666293300
+13,2022-10-22,12:30:00,Nottingham Forest,1,0,Liverpool,The City Ground,Nottingham Forest,1666438200
+13,2022-10-22,15:00:00,Everton,3,0,Crystal Palace,Goodison Park,Everton,1666447200
+13,2022-10-22,15:00:00,Manchester City,3,1,Brighton,Etihad Stadium,Manchester City,1666447200
+13,2022-10-22,17:30:00,Chelsea,1,1,Manchester United,Stamford Bridge,Draw,1666456200
+13,2022-10-23,14:00:00,Aston Villa,4,0,Brentford,Villa Park,Aston Villa,1666530000
+13,2022-10-23,14:00:00,Leeds,2,3,Fulham,Elland Road,Fulham,1666530000
+13,2022-10-23,14:00:00,Southampton,1,1,Arsenal,St. Mary's Stadium,Draw,1666530000
+13,2022-10-23,14:00:00,Wolves,0,4,Leicester,Molineux Stadium,Leicester,1666530000
+13,2022-10-23,16:30:00,Tottenham,1,2,Newcastle,Tottenham Hotspur Stadium,Newcastle,1666539000
+13,2022-10-24,20:00:00,West Ham,2,0,Bournemouth,London Stadium,West Ham,1666638000
+14,2022-10-29,12:30:00,Leicester,0,1,Manchester City,King Power Stadium,Manchester City,1667043000
+14,2022-10-29,15:00:00,Bournemouth,2,3,Tottenham,Vitality Stadium,Tottenham,1667052000
+14,2022-10-29,15:00:00,Brentford,1,1,Wolves,Gtech Community Stadium,Draw,1667052000
+14,2022-10-29,15:00:00,Brighton,4,1,Chelsea,The American Express Community Stadium,Brighton,1667052000
+14,2022-10-29,15:00:00,Crystal Palace,1,0,Southampton,Selhurst Park,Crystal Palace,1667052000
+14,2022-10-29,15:00:00,Newcastle,4,0,Aston Villa,St. James' Park,Newcastle,1667052000
+14,2022-10-29,17:30:00,Fulham,0,0,Everton,Craven Cottage,Draw,1667061000
+14,2022-10-29,19:45:00,Liverpool,1,2,Leeds,Anfield,Leeds,1667069100
+14,2022-10-30,14:00:00,Arsenal,5,0,Nottingham Forest,Emirates Stadium,Arsenal,1667138400
+14,2022-10-30,16:15:00,Manchester United,1,0,West Ham,Old Trafford,Manchester United,1667146500
+15,2022-11-05,15:00:00,Leeds,4,3,Bournemouth,Elland Road,Leeds,1667660400
+15,2022-11-05,15:00:00,Manchester City,2,1,Fulham,Etihad Stadium,Manchester City,1667660400
+15,2022-11-05,15:00:00,Nottingham Forest,2,2,Brentford,The City Ground,Draw,1667660400
+15,2022-11-05,15:00:00,Wolves,2,3,Brighton,Molineux Stadium,Brighton,1667660400
+15,2022-11-05,17:30:00,Everton,0,2,Leicester,Goodison Park,Leicester,1667669400
+15,2022-11-06,12:00:00,Chelsea,0,1,Arsenal,Stamford Bridge,Arsenal,1667736000
+15,2022-11-06,14:00:00,Aston Villa,3,1,Manchester United,Villa Park,Aston Villa,1667743200
+15,2022-11-06,14:00:00,Southampton,1,4,Newcastle,St. Mary's Stadium,Newcastle,1667743200
+15,2022-11-06,14:00:00,West Ham,1,2,Crystal Palace,London Stadium,Crystal Palace,1667743200
+15,2022-11-06,16:30:00,Tottenham,1,2,Liverpool,Tottenham Hotspur Stadium,Liverpool,1667752200
+16,2022-11-12,12:30:00,Manchester City,1,2,Brentford,Etihad Stadium,Brentford,1668256200
+16,2022-11-12,15:00:00,Bournemouth,3,0,Everton,Vitality Stadium,Bournemouth,1668265200
+16,2022-11-12,15:00:00,Liverpool,3,1,Southampton,Anfield,Liverpool,1668265200
+16,2022-11-12,15:00:00,Nottingham Forest,1,0,Crystal Palace,The City Ground,Nottingham Forest,1668265200
+16,2022-11-12,15:00:00,Tottenham,4,3,Leeds,Tottenham Hotspur Stadium,Tottenham,1668265200
+16,2022-11-12,15:00:00,West Ham,0,2,Leicester,London Stadium,Leicester,1668265200
+16,2022-11-12,17:30:00,Newcastle,1,0,Chelsea,St. James' Park,Newcastle,1668274200
+16,2022-11-12,19:45:00,Wolves,0,2,Arsenal,Molineux Stadium,Arsenal,1668282300
+16,2022-11-13,14:00:00,Brighton,1,2,Aston Villa,The American Express Community Stadium,Aston Villa,1668348000
+16,2022-11-13,16:30:00,Fulham,1,2,Manchester United,Craven Cottage,Manchester United,1668357000
+17,2022-12-26,12:30:00,Brentford,2,2,Tottenham,Gtech Community Stadium,Draw,1672057800
+17,2022-12-26,15:00:00,Crystal Palace,0,3,Fulham,Selhurst Park,Fulham,1672066800
+17,2022-12-26,15:00:00,Everton,1,2,Wolves,Goodison Park,Wolves,1672066800
+17,2022-12-26,15:00:00,Leicester,0,3,Newcastle,King Power Stadium,Newcastle,1672066800
+17,2022-12-26,15:00:00,Southampton,1,3,Brighton,St. Mary's Stadium,Brighton,1672066800
+17,2022-12-26,17:30:00,Aston Villa,1,3,Liverpool,Villa Park,Liverpool,1672075800
+17,2022-12-26,20:00:00,Arsenal,3,1,West Ham,Emirates Stadium,Arsenal,1672084800
+17,2022-12-27,17:30:00,Chelsea,2,0,Bournemouth,Stamford Bridge,Chelsea,1672162200
+17,2022-12-27,20:00:00,Manchester United,3,0,Nottingham Forest,Old Trafford,Manchester United,1672171200
+17,2022-12-28,20:00:00,Leeds,1,3,Manchester City,Elland Road,Manchester City,1672257600
+18,2022-12-30,19:45:00,West Ham,0,2,Brentford,London Stadium,Brentford,1672429500
+18,2022-12-30,20:00:00,Liverpool,2,1,Leicester,Anfield,Liverpool,1672430400
+18,2022-12-31,12:30:00,Wolves,0,1,Manchester United,Molineux Stadium,Manchester United,1672489800
+18,2022-12-31,15:00:00,Bournemouth,0,2,Crystal Palace,Vitality Stadium,Crystal Palace,1672498800
+18,2022-12-31,15:00:00,Fulham,2,1,Southampton,Craven Cottage,Fulham,1672498800
+18,2022-12-31,15:00:00,Manchester City,1,1,Everton,Etihad Stadium,Draw,1672498800
+18,2022-12-31,15:00:00,Newcastle,0,0,Leeds,St. James' Park,Draw,1672498800
+18,2022-12-31,17:30:00,Brighton,2,4,Arsenal,The American Express Community Stadium,Arsenal,1672507800
+18,2023-01-01,14:00:00,Tottenham,0,2,Aston Villa,Tottenham Hotspur Stadium,Aston Villa,1672581600
+18,2023-01-01,16:30:00,Nottingham Forest,1,1,Chelsea,The City Ground,Draw,1672590600
+19,2023-01-02,17:30:00,Brentford,3,1,Liverpool,Gtech Community Stadium,Brentford,1672680600
+19,2023-01-03,19:45:00,Arsenal,0,0,Newcastle,Emirates Stadium,Draw,1672775100
+19,2023-01-03,19:45:00,Everton,1,4,Brighton,Goodison Park,Brighton,1672775100
+19,2023-01-03,19:45:00,Leicester,0,1,Fulham,King Power Stadium,Fulham,1672775100
+19,2023-01-03,20:00:00,Manchester United,3,0,Bournemouth,Old Trafford,Manchester United,1672776000
+19,2023-01-04,19:30:00,Southampton,0,1,Nottingham Forest,St. Mary's Stadium,Nottingham Forest,1672860600
+19,2023-01-04,19:45:00,Leeds,2,2,West Ham,Elland Road,Draw,1672861500
+19,2023-01-04,20:00:00,Aston Villa,1,1,Wolves,Villa Park,Draw,1672862400
+19,2023-01-04,20:00:00,Crystal Palace,0,4,Tottenham,Selhurst Park,Tottenham,1672862400
+19,2023-01-05,20:00:00,Chelsea,0,1,Manchester City,Stamford Bridge,Manchester City,1672948800
+7,2023-01-12,20:00:00,Fulham,2,1,Chelsea,Craven Cottage,Fulham,1673553600
+20,2023-01-13,20:00:00,Aston Villa,2,1,Leeds,Villa Park,Aston Villa,1673640000
+20,2023-01-14,12:30:00,Manchester United,2,1,Manchester City,Old Trafford,Manchester United,1673699400
+20,2023-01-14,15:00:00,Brighton,3,0,Liverpool,The American Express Community Stadium,Brighton,1673708400
+20,2023-01-14,15:00:00,Everton,1,2,Southampton,Goodison Park,Southampton,1673708400
+20,2023-01-14,15:00:00,Nottingham Forest,2,0,Leicester,The City Ground,Nottingham Forest,1673708400
+20,2023-01-14,15:00:00,Wolves,1,0,West Ham,Molineux Stadium,Wolves,1673708400
+20,2023-01-14,17:30:00,Brentford,2,0,Bournemouth,Gtech Community Stadium,Brentford,1673717400
+20,2023-01-15,14:00:00,Chelsea,1,0,Crystal Palace,Stamford Bridge,Chelsea,1673791200
+20,2023-01-15,14:00:00,Newcastle,1,0,Fulham,St. James' Park,Newcastle,1673791200
+20,2023-01-15,16:30:00,Tottenham,0,2,Arsenal,Tottenham Hotspur Stadium,Arsenal,1673800200
+7,2023-01-18,20:00:00,Crystal Palace,1,1,Manchester United,Selhurst Park,Draw,1674072000
+7,2023-01-19,20:00:00,Manchester City,4,2,Tottenham,Etihad Stadium,Manchester City,1674158400
+21,2023-01-21,12:30:00,Liverpool,0,0,Chelsea,Anfield,Draw,1674304200
+21,2023-01-21,15:00:00,Bournemouth,1,1,Nottingham Forest,Vitality Stadium,Draw,1674313200
+21,2023-01-21,15:00:00,Leicester,2,2,Brighton,King Power Stadium,Draw,1674313200
+21,2023-01-21,15:00:00,Southampton,0,1,Aston Villa,St. Mary's Stadium,Aston Villa,1674313200
+21,2023-01-21,15:00:00,West Ham,2,0,Everton,London Stadium,West Ham,1674313200
+21,2023-01-21,17:30:00,Crystal Palace,0,0,Newcastle,Selhurst Park,Draw,1674322200
+21,2023-01-22,14:00:00,Leeds,0,0,Brentford,Elland Road,Draw,1674396000
+21,2023-01-22,14:00:00,Manchester City,3,0,Wolves,Etihad Stadium,Manchester City,1674396000
+21,2023-01-22,16:30:00,Arsenal,3,2,Manchester United,Emirates Stadium,Arsenal,1674405000
+21,2023-01-23,20:00:00,Fulham,0,1,Tottenham,Craven Cottage,Tottenham,1674504000
+22,2023-02-03,20:00:00,Chelsea,0,0,Fulham,Stamford Bridge,Draw,1675454400
+22,2023-02-04,12:30:00,Everton,1,0,Arsenal,Goodison Park,Everton,1675513800
+22,2023-02-04,15:00:00,Aston Villa,2,4,Leicester,Villa Park,Leicester,1675522800
+22,2023-02-04,15:00:00,Brentford,3,0,Southampton,Gtech Community Stadium,Brentford,1675522800
+22,2023-02-04,15:00:00,Brighton,1,0,Bournemouth,The American Express Community Stadium,Brighton,1675522800
+22,2023-02-04,15:00:00,Manchester United,2,1,Crystal Palace,Old Trafford,Manchester United,1675522800
+22,2023-02-04,15:00:00,Wolves,3,0,Liverpool,Molineux Stadium,Wolves,1675522800
+22,2023-02-04,17:30:00,Newcastle,1,1,West Ham,St. James' Park,Draw,1675531800
+22,2023-02-05,14:00:00,Nottingham Forest,1,0,Leeds,The City Ground,Nottingham Forest,1675605600
+22,2023-02-05,16:30:00,Tottenham,1,0,Manchester City,Tottenham Hotspur Stadium,Tottenham,1675614600
+8,2023-02-08,20:00:00,Manchester United,2,2,Leeds,Old Trafford,Draw,1675886400
+23,2023-02-11,12:30:00,West Ham,1,1,Chelsea,London Stadium,Draw,1676118600
+23,2023-02-11,15:00:00,Arsenal,1,1,Brentford,Emirates Stadium,Draw,1676127600
+23,2023-02-11,15:00:00,Crystal Palace,1,1,Brighton,Selhurst Park,Draw,1676127600
+23,2023-02-11,15:00:00,Fulham,2,0,Nottingham Forest,Craven Cottage,Fulham,1676127600
+23,2023-02-11,15:00:00,Leicester,4,1,Tottenham,King Power Stadium,Leicester,1676127600
+23,2023-02-11,15:00:00,Southampton,1,2,Wolves,St. Mary's Stadium,Wolves,1676127600
+23,2023-02-11,17:30:00,Bournemouth,1,1,Newcastle,Vitality Stadium,Draw,1676136600
+23,2023-02-12,14:00:00,Leeds,0,2,Manchester United,Elland Road,Manchester United,1676210400
+23,2023-02-12,16:30:00,Manchester City,3,1,Aston Villa,Etihad Stadium,Manchester City,1676219400
+23,2023-02-13,20:00:00,Liverpool,2,0,Everton,Anfield,Liverpool,1676318400
+12,2023-02-15,19:30:00,Arsenal,1,3,Manchester City,Emirates Stadium,Manchester City,1676489400
+24,2023-02-18,12:30:00,Aston Villa,2,4,Arsenal,Villa Park,Arsenal,1676723400
+24,2023-02-18,15:00:00,Brentford,1,1,Crystal Palace,Gtech Community Stadium,Draw,1676732400
+24,2023-02-18,15:00:00,Brighton,0,1,Fulham,The American Express Community Stadium,Fulham,1676732400
+24,2023-02-18,15:00:00,Chelsea,0,1,Southampton,Stamford Bridge,Southampton,1676732400
+24,2023-02-18,15:00:00,Everton,1,0,Leeds,Goodison Park,Everton,1676732400
+24,2023-02-18,15:00:00,Nottingham Forest,1,1,Manchester City,The City Ground,Draw,1676732400
+24,2023-02-18,15:00:00,Wolves,0,1,Bournemouth,Molineux Stadium,Bournemouth,1676732400
+24,2023-02-18,17:30:00,Newcastle,0,2,Liverpool,St. James' Park,Liverpool,1676741400
+24,2023-02-19,14:00:00,Manchester United,3,0,Leicester,Old Trafford,Manchester United,1676815200
+24,2023-02-19,16:30:00,Tottenham,2,0,West Ham,Tottenham Hotspur Stadium,Tottenham,1676824200
+25,2023-02-24,20:00:00,Fulham,1,1,Wolves,Craven Cottage,Draw,1677268800
+25,2023-02-25,15:00:00,Everton,0,2,Aston Villa,Goodison Park,Aston Villa,1677337200
+25,2023-02-25,15:00:00,Leeds,1,0,Southampton,Elland Road,Leeds,1677337200
+25,2023-02-25,15:00:00,Leicester,0,1,Arsenal,King Power Stadium,Arsenal,1677337200
+25,2023-02-25,15:00:00,West Ham,4,0,Nottingham Forest,London Stadium,West Ham,1677337200
+25,2023-02-25,17:30:00,Bournemouth,1,4,Manchester City,Vitality Stadium,Manchester City,1677346200
+25,2023-02-25,19:45:00,Crystal Palace,0,0,Liverpool,Selhurst Park,Draw,1677354300
+25,2023-02-26,13:30:00,Tottenham,2,0,Chelsea,Tottenham Hotspur Stadium,Tottenham,1677418200
+7,2023-03-01,19:45:00,Arsenal,4,0,Everton,Emirates Stadium,Arsenal,1677699900
+7,2023-03-01,20:00:00,Liverpool,2,0,Wolves,Anfield,Liverpool,1677700800
+26,2023-03-04,12:30:00,Manchester City,2,0,Newcastle,Etihad Stadium,Manchester City,1677933000
+26,2023-03-04,15:00:00,Arsenal,3,2,Bournemouth,Emirates Stadium,Arsenal,1677942000
+26,2023-03-04,15:00:00,Aston Villa,1,0,Crystal Palace,Villa Park,Aston Villa,1677942000
+26,2023-03-04,15:00:00,Brighton,4,0,West Ham,The American Express Community Stadium,Brighton,1677942000
+26,2023-03-04,15:00:00,Chelsea,1,0,Leeds,Stamford Bridge,Chelsea,1677942000
+26,2023-03-04,15:00:00,Wolves,1,0,Tottenham,Molineux Stadium,Wolves,1677942000
+26,2023-03-04,17:30:00,Southampton,1,0,Leicester,St. Mary's Stadium,Southampton,1677951000
+26,2023-03-05,14:00:00,Nottingham Forest,2,2,Everton,The City Ground,Draw,1678024800
+26,2023-03-05,16:30:00,Liverpool,7,0,Manchester United,Anfield,Liverpool,1678033800
+26,2023-03-06,20:00:00,Brentford,3,2,Fulham,Gtech Community Stadium,Brentford,1678132800
+27,2023-03-11,12:30:00,Bournemouth,1,0,Liverpool,Vitality Stadium,Bournemouth,1678537800
+27,2023-03-11,15:00:00,Everton,1,0,Brentford,Goodison Park,Everton,1678546800
+27,2023-03-11,15:00:00,Leeds,2,2,Brighton,Elland Road,Draw,1678546800
+27,2023-03-11,15:00:00,Leicester,1,3,Chelsea,King Power Stadium,Chelsea,1678546800
+27,2023-03-11,15:00:00,Tottenham,3,1,Nottingham Forest,Tottenham Hotspur Stadium,Tottenham,1678546800
+27,2023-03-11,17:30:00,Crystal Palace,0,1,Manchester City,Selhurst Park,Manchester City,1678555800
+27,2023-03-12,14:00:00,Fulham,0,3,Arsenal,Craven Cottage,Arsenal,1678629600
+27,2023-03-12,14:00:00,Manchester United,0,0,Southampton,Old Trafford,Draw,1678629600
+27,2023-03-12,14:00:00,West Ham,1,1,Aston Villa,London Stadium,Draw,1678629600
+27,2023-03-12,16:30:00,Newcastle,2,1,Wolves,St. James' Park,Newcastle,1678638600
+7,2023-03-15,19:30:00,Southampton,0,2,Brentford,St. Mary's Stadium,Brentford,1678908600
+8,2023-03-15,19:30:00,Brighton,1,0,Crystal Palace,The American Express Community Stadium,Brighton,1678908600
+28,2023-03-17,20:00:00,Nottingham Forest,1,2,Newcastle,The City Ground,Newcastle,1679083200
+28,2023-03-18,15:00:00,Aston Villa,3,0,Bournemouth,Villa Park,Aston Villa,1679151600
+28,2023-03-18,15:00:00,Brentford,1,1,Leicester,Gtech Community Stadium,Draw,1679151600
+28,2023-03-18,15:00:00,Southampton,3,3,Tottenham,St. Mary's Stadium,Draw,1679151600
+28,2023-03-18,15:00:00,Wolves,2,4,Leeds,Molineux Stadium,Leeds,1679151600
+28,2023-03-18,17:30:00,Chelsea,2,2,Everton,Stamford Bridge,Draw,1679160600
+28,2023-03-19,14:00:00,Arsenal,4,1,Crystal Palace,Emirates Stadium,Arsenal,1679234400
+29,2023-04-01,12:30:00,Manchester City,4,1,Liverpool,Etihad Stadium,Manchester City,1680348600
+29,2023-04-01,15:00:00,Bournemouth,2,1,Fulham,Vitality Stadium,Bournemouth,1680357600
+29,2023-04-01,15:00:00,Arsenal,4,1,Leeds,Emirates Stadium,Arsenal,1680357600
+29,2023-04-01,15:00:00,Brighton,3,3,Brentford,The American Express Community Stadium,Draw,1680357600
+29,2023-04-01,15:00:00,Crystal Palace,2,1,Leicester,Selhurst Park,Crystal Palace,1680357600
+29,2023-04-01,15:00:00,Nottingham Forest,1,1,Wolves,The City Ground,Draw,1680357600
+29,2023-04-01,17:30:00,Chelsea,0,2,Aston Villa,Stamford Bridge,Aston Villa,1680366600
+29,2023-04-02,14:00:00,West Ham,1,0,Southampton,London Stadium,West Ham,1680440400
+29,2023-04-02,16:30:00,Newcastle,2,0,Manchester United,St. James' Park,Newcastle,1680449400
+29,2023-04-03,20:00:00,Everton,1,1,Tottenham,Goodison Park,Draw,1680548400
+7,2023-04-04,19:45:00,Bournemouth,0,2,Brighton,Vitality Stadium,Brighton,1680633900
+7,2023-04-04,19:45:00,Leeds,2,1,Nottingham Forest,Elland Road,Leeds,1680633900
+7,2023-04-04,19:45:00,Leicester,1,2,Aston Villa,King Power Stadium,Aston Villa,1680633900
+8,2023-04-04,20:00:00,Chelsea,0,0,Liverpool,Stamford Bridge,Draw,1680634800
+7,2023-04-05,20:00:00,West Ham,1,5,Newcastle,London Stadium,Newcastle,1680721200
+25,2023-04-05,20:00:00,Manchester United,1,0,Brentford,Old Trafford,Manchester United,1680721200
+30,2023-04-08,12:30:00,Manchester United,2,0,Everton,Old Trafford,Manchester United,1680953400
+30,2023-04-08,15:00:00,Aston Villa,2,0,Nottingham Forest,Villa Park,Aston Villa,1680962400
+30,2023-04-08,15:00:00,Brentford,1,2,Newcastle,Gtech Community Stadium,Newcastle,1680962400
+30,2023-04-08,15:00:00,Fulham,0,1,West Ham,Craven Cottage,West Ham,1680962400
+30,2023-04-08,15:00:00,Leicester,0,1,Bournemouth,King Power Stadium,Bournemouth,1680962400
+30,2023-04-08,15:00:00,Tottenham,2,1,Brighton,Tottenham Hotspur Stadium,Tottenham,1680962400
+30,2023-04-08,15:00:00,Wolves,1,0,Chelsea,Molineux Stadium,Wolves,1680962400
+30,2023-04-08,17:30:00,Southampton,1,4,Manchester City,St. Mary's Stadium,Manchester City,1680971400
+30,2023-04-09,14:00:00,Leeds,1,5,Crystal Palace,Elland Road,Crystal Palace,1681045200
+30,2023-04-09,16:30:00,Liverpool,2,2,Arsenal,Anfield,Draw,1681054200
+31,2023-04-15,12:30:00,Aston Villa,3,0,Newcastle,Villa Park,Aston Villa,1681558200
+31,2023-04-15,15:00:00,Chelsea,1,2,Brighton,Stamford Bridge,Brighton,1681567200
+31,2023-04-15,15:00:00,Everton,1,3,Fulham,Goodison Park,Fulham,1681567200
+31,2023-04-15,15:00:00,Southampton,0,2,Crystal Palace,St. Mary's Stadium,Crystal Palace,1681567200
+31,2023-04-15,15:00:00,Wolves,2,0,Brentford,Molineux Stadium,Wolves,1681567200
+31,2023-04-15,15:15:00,Tottenham,2,3,Bournemouth,Tottenham Hotspur Stadium,Bournemouth,1681568100
+31,2023-04-15,17:30:00,Manchester City,3,1,Leicester,Etihad Stadium,Manchester City,1681576200
+31,2023-04-16,14:00:00,West Ham,2,2,Arsenal,London Stadium,Draw,1681650000
+31,2023-04-16,16:30:00,Nottingham Forest,0,2,Manchester United,The City Ground,Manchester United,1681659000
+31,2023-04-17,20:00:00,Leeds,1,6,Liverpool,Elland Road,Liverpool,1681758000
+32,2023-04-21,20:00:00,Arsenal,3,3,Southampton,Emirates Stadium,Draw,1682103600
+32,2023-04-22,12:30:00,Fulham,2,1,Leeds,Craven Cottage,Fulham,1682163000
+32,2023-04-22,15:00:00,Brentford,1,1,Aston Villa,Gtech Community Stadium,Draw,1682172000
+32,2023-04-22,15:00:00,Crystal Palace,0,0,Everton,Selhurst Park,Draw,1682172000
+32,2023-04-22,15:00:00,Leicester,2,1,Wolves,King Power Stadium,Leicester,1682172000
+32,2023-04-22,15:00:00,Liverpool,3,2,Nottingham Forest,Anfield,Liverpool,1682172000
+32,2023-04-23,14:00:00,Bournemouth,0,4,West Ham,Vitality Stadium,West Ham,1682254800
+32,2023-04-23,14:00:00,Newcastle,6,1,Tottenham,St. James' Park,Newcastle,1682254800
+33,2023-04-25,19:30:00,Wolves,2,0,Crystal Palace,Molineux Stadium,Wolves,1682447400
+33,2023-04-25,19:45:00,Aston Villa,1,0,Fulham,Villa Park,Aston Villa,1682448300
+33,2023-04-25,20:00:00,Leeds,1,1,Leicester,Elland Road,Draw,1682449200
+33,2023-04-26,19:30:00,Nottingham Forest,3,1,Brighton,The City Ground,Nottingham Forest,1682533800
+33,2023-04-26,19:45:00,West Ham,1,2,Liverpool,London Stadium,Liverpool,1682534700
+33,2023-04-26,19:45:00,Chelsea,0,2,Brentford,Stamford Bridge,Brentford,1682534700
+33,2023-04-26,20:00:00,Manchester City,4,1,Arsenal,Etihad Stadium,Manchester City,1682535600
+33,2023-04-27,19:45:00,Everton,1,4,Newcastle,Goodison Park,Newcastle,1682621100
+33,2023-04-27,19:45:00,Southampton,0,1,Bournemouth,St. Mary's Stadium,Bournemouth,1682621100
+33,2023-04-27,20:15:00,Tottenham,2,2,Manchester United,Tottenham Hotspur Stadium,Draw,1682622900
+34,2023-04-29,12:30:00,Crystal Palace,4,3,West Ham,Selhurst Park,Crystal Palace,1682767800
+34,2023-04-29,15:00:00,Brentford,2,1,Nottingham Forest,Gtech Community Stadium,Brentford,1682776800
+34,2023-04-29,15:00:00,Brighton,6,0,Wolves,The American Express Community Stadium,Brighton,1682776800
+34,2023-04-30,14:00:00,Bournemouth,4,1,Leeds,Vitality Stadium,Bournemouth,1682859600
+34,2023-04-30,14:00:00,Fulham,1,2,Manchester City,Craven Cottage,Manchester City,1682859600
+34,2023-04-30,14:00:00,Manchester United,1,0,Aston Villa,Old Trafford,Manchester United,1682859600
+34,2023-04-30,14:00:00,Newcastle,3,1,Southampton,St. James' Park,Newcastle,1682859600
+34,2023-04-30,16:30:00,Liverpool,4,3,Tottenham,Anfield,Liverpool,1682868600
+34,2023-05-01,20:00:00,Leicester,2,2,Everton,King Power Stadium,Draw,1682967600
+34,2023-05-02,20:00:00,Arsenal,3,1,Chelsea,Emirates Stadium,Arsenal,1683054000
+28,2023-05-03,20:00:00,Liverpool,1,0,Fulham,Anfield,Liverpool,1683140400
+28,2023-05-03,20:00:00,Manchester City,3,0,West Ham,Etihad Stadium,Manchester City,1683140400
+28,2023-05-04,20:00:00,Brighton,1,0,Manchester United,The American Express Community Stadium,Brighton,1683226800
